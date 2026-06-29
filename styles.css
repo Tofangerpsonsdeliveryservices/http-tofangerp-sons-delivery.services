@@ -1,0 +1,7 @@
+
+body{font-family:Arial,sans-serif;margin:0;background:#111;color:#fff}
+.hero{text-align:center;padding:40px;background:#000}
+.logo{width:260px;max-width:90%}
+section{padding:20px;max-width:1000px;margin:auto}
+h2{color:#f5c400}
+input,textarea{display:block;width:100%;margin:10px 0;padding:10px}
